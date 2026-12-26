@@ -1,4 +1,4 @@
-<img src="site/images/logo.png" width="96" alt="Lamet Lahbeb 2D">
+<img src="site/images/icone.png" width="96" alt="Lamet Lahbeb 2D">
 
 # Lamet Lahbeb 2D
 
